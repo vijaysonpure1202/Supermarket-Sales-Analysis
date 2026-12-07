@@ -93,7 +93,6 @@ Python is used for data cleaning, preprocessing, exploratory data analysis (EDA)
 6. Analyze sales by product category.
 7. Analyze sales by branch and city.
 8. Analyze customer types.
-9. Visualize sales trends using Matplotlib and Seaborn.
 
 ## 🗄️ SQL Analysis
 
@@ -113,13 +112,6 @@ SQL is used to store, manage, and analyze supermarket sales data.
 
 ### Example SQL Query
 
-
-SELECT
-    Product_line,
-    SUM(Total) AS Total_Sales
-FROM supermarket_sales
-GROUP BY Product_line
-ORDER BY Total_Sales DESC;
 
 The project aims to identify:
 
