@@ -1,0 +1,101 @@
+Customer_ID,Customer_Name,Age,Gender,City,Employment_Type,Annual_Income,Credit_Score,Loan_ID,Loan_Type,Loan_Amount,Interest_Rate,Loan_Term_Months,Loan_Status,Disbursed_Amount,EMI,Loan_Date,Default_Status,Branch
+1,Customer_001,29,Male,Bengaluru,Salaried,708106,621,L0001,Home Loan,1229295,12.81,12,Rejected,0,0.0,2025-04-22,No,Bengaluru MG Road
+2,Customer_002,36,Male,Ahmedabad,Salaried,1741601,829,L0002,Education Loan,562297,11.54,60,Approved,562297,12377.67,2025-03-23,Yes,Ahmedabad Main
+3,Customer_003,49,Female,Bengaluru,Salaried,691545,722,L0003,Home Loan,1278008,10.92,84,Approved,1278008,21828.89,2025-01-23,No,Bengaluru MG Road
+4,Customer_004,51,Male,Delhi,Salaried,1397713,700,L0004,Business Loan,3914260,10.75,48,Approved,3914260,100691.53,2025-04-27,Yes,Delhi Connaught
+5,Customer_005,40,Male,Nashik,Salaried,1037182,692,L0005,Education Loan,1433126,15.01,36,Approved,1433126,49686.8,2025-05-17,No,Nashik Road
+6,Customer_006,26,Male,Ahmedabad,Business,753405,633,L0006,Education Loan,895775,9.93,240,Approved,895775,8602.92,2025-06-16,Yes,Ahmedabad Main
+7,Customer_007,25,Male,Mumbai,Self-employed,1081303,687,L0007,Home Loan,2269852,15.72,84,Approved,2269852,44722.72,2025-11-26,No,Mumbai Central
+8,Customer_008,51,Male,Bengaluru,Salaried,757215,837,L0008,Business Loan,1402018,14.22,120,Approved,1402018,21954.47,2025-04-23,No,Bengaluru MG Road
+9,Customer_009,30,Female,Pune,Salaried,469950,628,L0009,Personal Loan,880555,13.62,24,Approved,880555,42120.08,2025-11-02,Yes,Pune Camp
+10,Customer_010,51,Female,Ahmedabad,Salaried,1666657,608,L0010,Business Loan,3449409,9.9,84,Rejected,0,0.0,2025-02-27,No,Ahmedabad Main
+11,Customer_011,40,Female,Nagpur,Self-employed,246805,684,L0011,Business Loan,3495901,9.11,24,Approved,3495901,159885.83,2025-11-24,No,Nagpur Main
+12,Customer_012,54,Male,Nagpur,Self-employed,578792,826,L0012,Business Loan,302398,12.89,180,Rejected,0,0.0,2025-07-05,No,Nagpur Main
+13,Customer_013,41,Male,Mumbai,Salaried,1429833,590,L0013,Home Loan,4576783,14.84,240,Rejected,0,0.0,2025-03-06,No,Mumbai Central
+14,Customer_014,30,Female,Ahmedabad,Salaried,795864,820,L0014,Business Loan,2074769,16.18,240,Approved,2074769,29145.89,2025-06-09,No,Ahmedabad Main
+15,Customer_015,47,Female,Chennai,Business,1186835,611,L0015,Personal Loan,285612,8.08,12,Rejected,0,0.0,2025-10-29,No,Chennai Main
+16,Customer_016,57,Male,Kolkata,Salaried,255080,586,L0016,Home Loan,2420502,8.11,12,Rejected,0,0.0,2025-06-19,No,Kolkata Park Street
+17,Customer_017,26,Male,Bengaluru,Business,1257987,659,L0017,Business Loan,854956,14.01,180,Approved,854956,11391.55,2025-07-28,No,Bengaluru MG Road
+18,Customer_018,34,Male,Pune,Business,1143979,731,L0018,Education Loan,962143,11.7,12,Approved,962143,85350.27,2025-02-20,No,Pune Camp
+19,Customer_019,25,Female,Hyderabad,Salaried,761470,648,L0019,Personal Loan,612336,11.54,120,Approved,612336,8623.18,2025-08-25,Yes,Hyderabad Central
+20,Customer_020,37,Male,Chennai,Business,445329,575,L0020,Business Loan,3806553,7.63,24,Rejected,0,0.0,2025-05-02,No,Chennai Main
+21,Customer_021,32,Female,Chennai,Self-employed,688260,755,L0021,Home Loan,1881076,10.91,120,Approved,1881076,25816.09,2025-08-21,No,Chennai Main
+22,Customer_022,40,Female,Ahmedabad,Business,1746611,799,L0022,Personal Loan,249122,10.17,12,Approved,249122,21921.48,2025-06-10,No,Ahmedabad Main
+23,Customer_023,25,Male,Kolkata,Self-employed,1294553,821,L0023,Personal Loan,109642,16.15,24,Approved,109642,5376.27,2025-02-04,Yes,Kolkata Park Street
+24,Customer_024,37,Female,Pune,Business,756351,846,L0024,Business Loan,466688,13.07,120,Approved,466688,6987.43,2025-06-11,No,Pune Camp
+25,Customer_025,38,Male,Hyderabad,Salaried,797034,752,L0025,Personal Loan,754318,13.31,180,Approved,754318,9698.33,2025-02-07,No,Hyderabad Central
+26,Customer_026,22,Female,Kolkata,Business,449675,587,L0026,Business Loan,1194033,12.05,36,Rejected,0,0.0,2025-06-28,No,Kolkata Park Street
+27,Customer_027,26,Male,Hyderabad,Self-employed,570819,774,L0027,Business Loan,3250860,10.22,240,Rejected,0,0.0,2025-10-11,No,Hyderabad Central
+28,Customer_028,41,Male,Nagpur,Self-employed,482071,604,L0028,Business Loan,951995,9.95,48,Rejected,0,0.0,2025-06-25,No,Nagpur Main
+29,Customer_029,35,Female,Ahmedabad,Self-employed,766639,576,L0029,Home Loan,4053211,14.96,12,Rejected,0,0.0,2025-01-02,No,Ahmedabad Main
+30,Customer_030,43,Male,Bengaluru,Salaried,1794473,776,L0030,Business Loan,3259783,11.35,12,Rejected,0,0.0,2025-12-20,No,Bengaluru MG Road
+31,Customer_031,31,Male,Hyderabad,Business,1398729,625,L0031,Education Loan,367272,7.88,84,Approved,367272,5702.45,2025-01-21,Yes,Hyderabad Central
+32,Customer_032,44,Male,Nashik,Business,455573,731,L0032,Business Loan,3968811,11.16,36,Approved,3968811,130234.7,2025-03-25,No,Nashik Road
+33,Customer_033,33,Female,Mumbai,Salaried,1784687,720,L0033,Education Loan,620444,9.9,24,Approved,620444,28601.71,2025-08-29,Yes,Mumbai Central
+34,Customer_034,36,Male,Chennai,Self-employed,880031,666,L0034,Personal Loan,74813,13.44,120,Approved,74813,1136.54,2025-05-23,No,Chennai Main
+35,Customer_035,44,Female,Ahmedabad,Self-employed,297882,609,L0035,Car Loan,948967,12.73,60,Rejected,0,0.0,2025-01-20,No,Ahmedabad Main
+36,Customer_036,28,Female,Hyderabad,Business,897829,773,L0036,Business Loan,2445063,8.54,48,Approved,2445063,60312.84,2025-01-01,No,Hyderabad Central
+37,Customer_037,55,Male,Hyderabad,Self-employed,386745,719,L0037,Business Loan,1616657,13.47,24,Approved,1616657,77216.2,2025-06-08,No,Hyderabad Central
+38,Customer_038,48,Female,Delhi,Business,860033,833,L0038,Personal Loan,251158,11.28,120,Approved,251158,3499.63,2025-11-12,No,Delhi Connaught
+39,Customer_039,58,Female,Delhi,Business,240851,705,L0039,Car Loan,1081570,11.37,84,Approved,1081570,18730.19,2025-04-20,No,Delhi Connaught
+40,Customer_040,54,Female,Nagpur,Business,417829,695,L0040,Business Loan,3084404,13.2,84,Rejected,0,0.0,2025-05-01,No,Nagpur Main
+41,Customer_041,41,Male,Nashik,Salaried,291223,573,L0041,Personal Loan,548216,13.0,24,Rejected,0,0.0,2025-08-22,No,Nashik Road
+42,Customer_042,48,Male,Delhi,Self-employed,1078132,674,L0042,Personal Loan,737926,13.69,24,Approved,737926,35321.98,2025-12-23,No,Delhi Connaught
+43,Customer_043,55,Female,Mumbai,Business,762606,612,L0043,Education Loan,379632,14.71,240,Rejected,0,0.0,2025-10-14,No,Mumbai Central
+44,Customer_044,60,Female,Chennai,Business,1748426,808,L0044,Education Loan,1248970,11.51,36,Approved,1248970,41191.98,2025-05-13,No,Chennai Main
+45,Customer_045,37,Female,Ahmedabad,Self-employed,1554386,672,L0045,Car Loan,2044959,8.2,60,Approved,2044959,41660.41,2025-10-04,No,Ahmedabad Main
+46,Customer_046,27,Male,Nagpur,Salaried,1043283,628,L0046,Personal Loan,117348,11.23,84,Approved,117348,2023.5,2025-08-01,Yes,Nagpur Main
+47,Customer_047,25,Male,Delhi,Self-employed,1464903,560,L0047,Business Loan,1895433,11.79,84,Rejected,0,0.0,2025-06-02,No,Delhi Connaught
+48,Customer_048,46,Female,Ahmedabad,Business,1780639,829,L0048,Business Loan,1225006,11.89,60,Approved,1225006,27181.54,2025-06-22,Yes,Ahmedabad Main
+49,Customer_049,47,Male,Chennai,Salaried,1544967,823,L0049,Home Loan,3805281,12.83,12,Rejected,0,0.0,2025-08-08,No,Chennai Main
+50,Customer_050,30,Female,Nagpur,Salaried,785587,744,L0050,Car Loan,1087767,11.59,84,Approved,1087767,18964.37,2025-08-04,No,Nagpur Main
+51,Customer_051,38,Male,Chennai,Salaried,1371243,576,L0051,Car Loan,1140455,13.35,12,Rejected,0,0.0,2025-01-16,No,Chennai Main
+52,Customer_052,37,Male,Mumbai,Business,559568,672,L0052,Personal Loan,546564,13.53,48,Approved,546564,14807.13,2025-07-08,No,Mumbai Central
+53,Customer_053,32,Male,Nagpur,Self-employed,466699,846,L0053,Home Loan,3116887,12.68,120,Approved,3116887,45952.03,2025-02-08,No,Nagpur Main
+54,Customer_054,59,Male,Pune,Business,872464,611,L0054,Business Loan,3582610,7.87,240,Rejected,0,0.0,2025-08-08,No,Pune Camp
+55,Customer_055,45,Male,Ahmedabad,Business,955613,556,L0055,Education Loan,1128027,8.45,84,Rejected,0,0.0,2025-11-22,No,Ahmedabad Main
+56,Customer_056,51,Male,Delhi,Salaried,1778880,817,L0056,Car Loan,2457260,14.47,180,Approved,2457260,33503.9,2025-05-18,No,Delhi Connaught
+57,Customer_057,42,Male,Pune,Self-employed,1185400,674,L0057,Education Loan,1295061,12.99,120,Approved,1295061,19329.01,2025-06-16,No,Pune Camp
+58,Customer_058,33,Female,Nashik,Self-employed,781804,724,L0058,Car Loan,1358754,12.5,240,Approved,1358754,15437.36,2025-07-28,No,Nashik Road
+59,Customer_059,53,Male,Chennai,Business,1732841,801,L0059,Education Loan,136161,8.34,48,Approved,136161,3345.86,2025-12-06,No,Chennai Main
+60,Customer_060,59,Female,Chennai,Business,1353423,726,L0060,Education Loan,1254248,10.48,180,Approved,1254248,13848.9,2025-03-03,No,Chennai Main
+61,Customer_061,34,Female,Pune,Business,1363788,644,L0061,Personal Loan,276895,14.15,60,Approved,276895,6464.42,2025-09-26,Yes,Pune Camp
+62,Customer_062,60,Female,Pune,Salaried,861273,666,L0062,Car Loan,952632,10.22,240,Rejected,0,0.0,2025-01-24,No,Pune Camp
+63,Customer_063,25,Female,Nagpur,Business,1269447,602,L0063,Home Loan,2885211,11.72,180,Rejected,0,0.0,2025-06-24,No,Nagpur Main
+64,Customer_064,33,Male,Bengaluru,Self-employed,479258,583,L0064,Education Loan,1131267,8.17,12,Rejected,0,0.0,2025-03-19,No,Bengaluru MG Road
+65,Customer_065,31,Female,Pune,Salaried,488410,835,L0065,Education Loan,1371540,12.87,48,Approved,1371540,36706.55,2025-08-15,No,Pune Camp
+66,Customer_066,41,Female,Bengaluru,Business,1542388,580,L0066,Business Loan,3404159,8.39,48,Rejected,0,0.0,2025-11-17,No,Bengaluru MG Road
+67,Customer_067,35,Female,Pune,Salaried,743033,638,L0067,Business Loan,614844,8.91,120,Approved,614844,7758.67,2025-11-01,Yes,Pune Camp
+68,Customer_068,52,Female,Mumbai,Salaried,844199,694,L0068,Education Loan,249274,13.69,60,Approved,249274,5760.19,2025-12-05,No,Mumbai Central
+69,Customer_069,34,Female,Pune,Business,711459,626,L0069,Car Loan,796582,8.14,36,Approved,796582,25013.46,2025-11-01,Yes,Pune Camp
+70,Customer_070,58,Female,Chennai,Salaried,1222930,705,L0070,Education Loan,670941,12.0,180,Approved,670941,8052.42,2025-08-10,No,Chennai Main
+71,Customer_071,42,Female,Mumbai,Salaried,720089,844,L0071,Business Loan,387012,16.5,60,Approved,387012,9514.5,2025-03-31,No,Mumbai Central
+72,Customer_072,52,Female,Bengaluru,Salaried,1467525,773,L0072,Education Loan,291349,11.73,120,Approved,291349,4134.66,2025-03-24,No,Bengaluru MG Road
+73,Customer_073,43,Female,Chennai,Self-employed,1629538,755,L0073,Business Loan,453918,11.59,84,Approved,453918,7913.71,2025-07-26,No,Chennai Main
+74,Customer_074,54,Male,Ahmedabad,Self-employed,1106642,577,L0074,Personal Loan,593623,10.76,180,Rejected,0,0.0,2025-11-17,No,Ahmedabad Main
+75,Customer_075,50,Male,Nashik,Self-employed,1391797,617,L0075,Car Loan,2037592,15.43,180,Rejected,0,0.0,2025-03-04,No,Nashik Road
+76,Customer_076,23,Male,Nagpur,Self-employed,1395193,557,L0076,Business Loan,2011236,8.34,24,Rejected,0,0.0,2025-08-25,No,Nagpur Main
+77,Customer_077,29,Male,Chennai,Business,852078,810,L0077,Car Loan,1942692,15.01,180,Approved,1942692,27202.97,2025-07-16,No,Chennai Main
+78,Customer_078,34,Male,Pune,Self-employed,1110197,724,L0078,Business Loan,1420603,14.88,60,Approved,1420603,33706.63,2025-10-24,No,Pune Camp
+79,Customer_079,53,Male,Chennai,Business,1255737,726,L0079,Car Loan,2479310,10.89,84,Approved,2479310,42308.57,2025-05-03,No,Chennai Main
+80,Customer_080,58,Female,Nashik,Self-employed,331535,712,L0080,Education Loan,899499,10.97,36,Approved,899499,29435.67,2025-09-15,Yes,Nashik Road
+81,Customer_081,59,Female,Pune,Self-employed,449110,819,L0081,Education Loan,132186,14.0,120,Approved,132186,2052.4,2025-02-08,No,Pune Camp
+82,Customer_082,52,Female,Hyderabad,Business,1692706,753,L0082,Home Loan,3256207,15.17,240,Approved,3256207,43286.97,2025-09-07,No,Hyderabad Central
+83,Customer_083,56,Male,Kolkata,Salaried,732348,697,L0083,Personal Loan,833041,8.31,24,Approved,833041,37794.08,2025-02-21,No,Kolkata Park Street
+84,Customer_084,50,Male,Bengaluru,Salaried,336450,716,L0084,Home Loan,2960947,10.73,120,Rejected,0,0.0,2025-09-29,No,Bengaluru MG Road
+85,Customer_085,48,Male,Nagpur,Salaried,405608,745,L0085,Business Loan,3165274,9.67,36,Approved,3165274,101644.79,2025-08-24,No,Nagpur Main
+86,Customer_086,38,Male,Chennai,Self-employed,1661053,829,L0086,Personal Loan,127449,11.48,84,Approved,127449,2214.54,2025-08-06,No,Chennai Main
+87,Customer_087,38,Female,Bengaluru,Salaried,1046760,797,L0087,Home Loan,2489825,10.93,84,Approved,2489825,42540.29,2025-06-01,No,Bengaluru MG Road
+88,Customer_088,23,Female,Bengaluru,Salaried,1426839,575,L0088,Business Loan,3425478,11.97,60,Rejected,0,0.0,2025-04-28,No,Bengaluru MG Road
+89,Customer_089,60,Female,Nashik,Business,638735,678,L0089,Personal Loan,708765,8.37,12,Approved,708765,61775.67,2025-10-24,No,Nashik Road
+90,Customer_090,45,Male,Pune,Self-employed,925179,762,L0090,Personal Loan,260548,8.69,240,Approved,260548,2292.53,2025-09-14,No,Pune Camp
+91,Customer_091,39,Male,Bengaluru,Self-employed,858956,723,L0091,Home Loan,4428648,16.17,36,Approved,4428648,156070.07,2025-12-13,No,Bengaluru MG Road
+92,Customer_092,47,Female,Pune,Self-employed,269189,685,L0092,Business Loan,818368,11.59,60,Approved,818368,18035.04,2025-07-10,No,Pune Camp
+93,Customer_093,28,Male,Chennai,Salaried,1539283,837,L0093,Car Loan,1128481,13.33,180,Approved,1128481,14523.93,2025-07-29,No,Chennai Main
+94,Customer_094,29,Male,Mumbai,Salaried,878298,802,L0094,Home Loan,1315305,9.61,240,Rejected,0,0.0,2025-08-21,No,Mumbai Central
+95,Customer_095,45,Female,Kolkata,Business,1763788,629,L0095,Education Loan,1473470,8.39,180,Approved,1473470,14414.99,2025-05-24,Yes,Kolkata Park Street
+96,Customer_096,24,Female,Nashik,Self-employed,1172594,670,L0096,Car Loan,616723,16.33,84,Approved,616723,12365.59,2025-07-03,No,Nashik Road
+97,Customer_097,25,Female,Bengaluru,Salaried,496187,782,L0097,Home Loan,2279272,13.28,12,Rejected,0,0.0,2025-06-20,No,Bengaluru MG Road
+98,Customer_098,37,Male,Kolkata,Salaried,383885,833,L0098,Personal Loan,664867,9.44,48,Approved,664867,16684.5,2025-11-02,No,Kolkata Park Street
+99,Customer_099,22,Female,Nagpur,Salaried,1372913,678,L0099,Personal Loan,165266,13.45,12,Rejected,0,0.0,2025-07-03,No,Nagpur Main
+100,Customer_100,37,Female,Mumbai,Salaried,796516,576,L0100,Personal Loan,827747,11.29,24,Rejected,0,0.0,2025-02-02,No,Mumbai Central
